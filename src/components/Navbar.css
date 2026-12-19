@@ -1,0 +1,37 @@
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 18px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.navbar-title {
+  margin: 0;
+  margin-right: auto;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.02em;
+}
+
+.info-line {
+  font-size: 0.925rem;
+  color: #4b5563;
+  margin-left: 16px;
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    padding: 16px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .info-line {
+    margin-left: 0;
+  }
+}
